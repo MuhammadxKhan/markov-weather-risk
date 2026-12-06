@@ -159,7 +159,7 @@ def main():
     print(f"Monte Carlo probability: {mc:.6f}")
     print(f"Monte Carlo standard error: {se:.6f}")
     if 0 < mc < 1:
-    print(f"Approximate 95% MC interval: [{lower:.6f}, {upper:.6f}]")
+        print(f"Approximate 95% MC interval: [{lower:.6f}, {upper:.6f}]")
     print(f"Pure premium (exact): £{A * exact:,.2f}")
 
 
