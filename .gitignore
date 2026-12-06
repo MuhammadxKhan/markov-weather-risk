@@ -221,3 +221,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# LaTeX
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.run.xml
+
+# Original dataset
+/data/*.txt
+
+# Development
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
