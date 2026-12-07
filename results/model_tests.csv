@@ -1,0 +1,5 @@
+test,statistic,df,p_value
+Markov vs iid,3901.708460044116,4,<1e-300
+Seasonal vs pooled,121.90649179366301,18,1.8311e-17
+Historical vs pooled,9.958729313439108,6,0.126401
+First-order Markov,523.31076183206,12,2.41171e-104
