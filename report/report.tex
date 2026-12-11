@@ -1,0 +1,558 @@
+\documentclass[11pt,a4paper]{article}
+
+% Page layout
+\usepackage[
+    margin=27mm,
+    headheight=14pt,
+    headsep=7mm,
+    footskip=27pt
+]{geometry}
+
+% Typography
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\usepackage{amsmath,amssymb}
+\usepackage{microtype}
+\usepackage{setspace}
+
+% Tables and figures
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+
+% Formatting
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+
+% References
+\usepackage[round,authoryear]{natbib}
+\usepackage[hidelinks]{hyperref}
+
+% Colours
+\definecolor{ink}{HTML}{1F2328}
+\definecolor{slate}{HTML}{5B6169}
+\definecolor{rulegrey}{HTML}{B8BCC2}
+\definecolor{leicesterred}{HTML}{C8102E}
+
+% Paragraph formatting
+\setstretch{1.08}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+% Section formatting
+\titleformat{\section}
+    {\Large\bfseries\color{ink}}
+    {\thesection}{0.5em}{}
+
+\titleformat{\subsection}
+    {\large\bfseries\color{ink}}
+    {\thesubsection}{0.5em}{}
+
+\titleformat{\subsubsection}
+    {\normalsize\bfseries\color{ink}}
+    {\thesubsubsection}{0.5em}{}
+
+% Header and footer
+\pagestyle{fancy}
+\fancyhf{}
+
+\fancyhead[L]{\small\color{slate}
+    \textsc{Markov Weather Risk}}
+
+\fancyhead[R]{\small\color{slate}
+    Markov Processes Project}
+
+\fancyfoot[C]{\small\color{slate}\thepage}
+
+\renewcommand{\headrulewidth}{0.3pt}
+
+\renewcommand{\headrule}{
+    {\color{rulegrey}
+    \hrule width\headwidth height\headrulewidth}
+    \vskip-\headrulewidth
+}
+
+\setcounter{tocdepth}{2}
+\setcounter{secnumdepth}{3}
+
+% University crest -- embedded image data
+% No external image file required.
+\newcommand{\universitycrest}{%
+\raisebox{0pt}[87.877bp][0pt]{%
+\makebox[25mm][l]{%
+\pdfliteral{
+q
+70.866 0 0 87.877 0 0 cm
+BI
+/W 96
+/H 119
+/BPC 4
+/CS [/I /RGB 7 <FFFFFFFFFFFEFDFFFFF1E8E87B6D74A03F4AC31E2FBF1322>]
+/F [/AHx /Fl]
+ID
+78DAB598CD77EA2814C081D83D90D759033EDF3A1A8DDBB6E63DB7B656B39EB1953F2086FCFB73817CA989B573CE70DA
+D38A3FB81FDC0B1730FA56A338FE561338FD568BFE6F9E7C9FBFDF5ACF47F73A33F0FC544A764FE361353FBD6F7A1ED4
+FC627747DBB29A17EBF28E56909AE7CBE31DADC08D3EFF99D7477389995BBC89F5395DAEF42D7EA5E66702F456857A98
+CF114367B69C10A3C930FFC610FBD5E50F12E10733C097FA8D22FCCB948D36DAF2A3AAE392D7DBF901239AC48B6A427D
+883FA0E3AF95EFB8E40B2A92290B7342B2CA59115A468CED105AF7F1AF984DA62ADC30BAF0FC16B3D1B30CB78CFDECE3
+238A15154A211C7875206E95228450CCB36B5E4F2992E3DD0CF81F4E5FFD0ABCEDA02A303DFC33C574591E30ADF90DC5
+ECB1CC3193611FBF6108162B4798551E87A164094B86D8A88707723C83F98388ACAB0512C12C3179304549AFFFDFF7B3
+F1E72C2C7ED7FE7FDFBF8CE1E7B8EB5F5F33959C2BD1866819132E090FB37EFE80A81414A33AC040434A10C3E8A1777D
+ADC12C86DF3AC08EFF30C4E792B2B09F87E8A43B8CF0A4E60FD09170AA46A65F1F89580A48930139466C81119FF4F305
+61628715CE9AEC8C384D2453EB817C89C5B88C54DC66634C03FD8AE26C28BF76D9B1D875D26BBFDB1FCD6E381F4B73D4
+36995C42959D8E5BFB9505B4DB774AF3F5FEA6CBCF55CCE7466F653CDF7747F4F240CFECDEBD3CB9030246DCDE0FB733
+0487076549CE309C1068BCB8B51F963A228CD9633C81B542309406469B417E67A6FEACA97804C9930DFBF3F0504874CE
+239AFD5DC5D315AF37C9095FF1CB7C34C44F97F9359F9CC2217DA2F5E18AC78F851C889F02676FEC8A7F30D1407CE681
+7EA2577C5046CB81FC0DCA590FAF9F1E07F211445FF33C7BEDCF471D4D0A8C2E7944D787A03F1FA3C6FD673C3839EB3D
+2FC432EFE39393E83D2F729459F76357BB407CDA46DD0288651F7FC0FA4D38045A92FBD91983F32EFAAB87D7AF817E86
+E50AE2F9EE7D9AE4E1EFDD2A9E21C2C2327AE8DBFF9F606548BCD86BA85D4C9267F6CFE7361681DEF49E2FB389897F1F
+813A7EDA2C2C8F7BFBC1ECE2EC6DDCA34FA17E41B2C3F790EEE19FE3F1632AE36AFC01F59C7727B42C4B2B1F21C52747
+7380931221A75F4E96D77C2E1729D8E7FD9999BD99DA7F101AC7F32D4FAE78D8CD854D70D7421305D97355452244948D
+B80BFE0991A6727CC8E378B9A93E102448D0F0C8D687569F6EE9B8FF2CCBFD67B7C71AE8780ABFCAF2DDD2D1D8FD5377
+7B2C6FEB4921D2F48927F7D487B9E599E5E5E4A22AB45B9ABEAC140F7894A644CCD3151E9D7FA73FE36918FFB9E8DCB0
+1FC053E07DFDD17EF3E12AFC2039EF8D2C4A9C10969D1D0C112C03673C38EB3D4E419517E28A68D53D6034145A4C2846
+E9995927C2C154E19CAA1E3BDF9899A0288E11C62A3B2B2D2D291038E885750DC8310FA0827B8FDA52D5A50707CD2164
+AC83086D678222942736FE3F64D76F863910E2F127DC6058D2F143254D3FB1B02B55A6E90AE2D51AFC243B0ACDEAE506
+24EB78DFAB8F0844D08AB4A61552D4F518A1EBD6090AF450C05B0352DE2A54B46E61DD5245A44E7D10007647AD42272C
+EB82AC3D08F5CC5EA65E84E3951DD9883EE1711B01CB464936F7EA570AA9A60A3B55E57097D7AFAC5107EE6D23EBA13A
+860A2C8F8D3EEBA67002E6455547022894125E9DFC856AEC9DD5CB78C0A255077685B9B3585F5005AF46EAC85ABB6AF6
+03E23E711FEFBAD1A290E3C699739BB6CDFE215227E0C2CA1C8FAB191484728ADB9BAA5D0270A913A037A289071F6F39
+B16BFB225B1EDBF191F2161CE443755F602E61AAE91B6BDD3102FAADB07002721C56F1599F3B76FAD6DADAE25A0004DC
+BE72D4DAF95E89CBE9FD1AAFFC1AE8C85F19CB55E02E61E47AFA5640666B38FD6E87BD97F6EE697AB46F05509BF87AEB
+CE13B1B085E8168B9EE96B01D2AA9C239787B1BD381482057DD3D702ACC9B9BF809869023E92BEFFFA75A116003ECDBC
+3F0BB89F623E30BD17902209269BE6321FF1A1E941807DAA7921F4A769AB5D2C4643D3DB6B9CF3A9A8F7650D5BA69FA3
+FF7D8478D93268EEBFCAE928C4C0838A3799F0EABEB925D2FB60F005C64D57696403C13E56C1220EF24E40A55111313F
+5CDC78E2F126733ED6E5B374DA0C19DB31D9AEDA628B9D6F5658DD7C43F21A21A994A4DE98DB6F4ECC462328A198F0B6
+7CF54845FCB410784E90F8F255CB690407D5FCB6EB3B8BE0669EFB60BA83C74E23E71B71DF3B5BF5A6F8956F9AE6160A
+6CBEF79D9088F1EDB8B9B4009C7A8F2B3B1210E5DF790626920F4CFF2FA403B758>
+EI
+Q
+}%
+}}%
+}
+
+\begin{document}
+
+% ==================================================
+% TITLE PAGE
+% ==================================================
+
+\begin{titlepage}
+\thispagestyle{empty}
+
+\begin{tikzpicture}[
+    remember picture,
+    overlay,
+    every node/.style={inner sep=0pt}
+]
+
+% University crest
+\node[anchor=north]
+at ([yshift=-100.124bp]current page.north)
+{
+    \universitycrest
+};
+
+% University name
+\node[anchor=base]
+at ([yshift=-213.54bp]current page.north)
+{
+    \large\textsc{University of Leicester}
+};
+
+\node[anchor=base]
+at ([yshift=-230.90bp]current page.north)
+{
+    \small\color{slate}
+    School of Computing and Mathematical Sciences
+};
+
+% Document type
+\node[anchor=base]
+at ([yshift=-364.89bp]current page.north)
+{
+    \small\color{slate}
+    \textsc{Markov Processes Project}
+};
+
+% Upper red divider
+\draw[leicesterred,line width=0.9pt]
+    ([xshift=-14mm,yshift=-391.073bp]current page.north)
+    --
+    ([xshift=14mm,yshift=-391.073bp]current page.north);
+
+% Main title
+\node[anchor=base]
+at ([yshift=-421.43bp]current page.north)
+{
+    \LARGE\bfseries\color{ink}
+    Markov Weather Risk
+};
+
+% Subtitle
+\node[anchor=base]
+at ([yshift=-448.43bp]current page.north)
+{
+    \Large\color{ink}
+    Markov Chain Modelling of Daily Rainfall
+};
+
+\node[anchor=base]
+at ([yshift=-465.25bp]current page.north)
+{
+    \Large\color{ink}
+    and Rainfall-Index Insurance Pricing
+};
+
+% Lower red divider
+\draw[leicesterred,line width=0.9pt]
+    ([xshift=-14mm,yshift=-494.673bp]current page.north)
+    --
+    ([xshift=14mm,yshift=-494.673bp]current page.north);
+
+% Student information
+\node[anchor=north]
+at ([yshift=-665bp]current page.north)
+{
+    \renewcommand{\arraystretch}{1.28}
+    \begin{tabular}{r l}
+        \small\color{slate}Student
+            & Muhammad Khan \\
+        \small\color{slate}Programme
+            & BSc Mathematics  \\
+        \small\color{slate}Module
+            & MA7404 \\
+        \small\color{slate}Lecturer
+            & Dr Bogdan Grechuk \\
+        \small\color{slate}Date
+            & December 2026
+    \end{tabular}
+};
+
+\end{tikzpicture}
+
+\null
+
+\end{titlepage}
+
+% ==================================================
+% ABSTRACT
+% ==================================================
+
+\pagenumbering{roman}
+
+\begin{center}
+    \large\bfseries Abstract
+\end{center}
+
+\vspace{1em}
+
+% Write abstract here.
+
+
+\vspace{1em}
+
+{\small
+\textbf{Keywords:}
+Markov chains; rainfall; stochastic modelling;
+Monte Carlo simulation; absorbing states;
+rainfall-index insurance.
+}
+
+% ==================================================
+% CONTENTS
+% ==================================================
+
+\clearpage
+
+\tableofcontents
+
+\clearpage
+\pagenumbering{arabic}
+
+% ==================================================
+% MAIN REPORT
+% ==================================================
+
+\section{Introduction}
+
+Outdoor events in particular are susceptible to adverse weather conditions, with prolonged periods of rainfall resulting in potential cancellations, reduced attendance, or financial loss. Thus, insurance companies may therefore offer rainfall-index insurance, which must estimate the probability of conditions that would trigger a payout. Unlike traditional insurance based on individual losses, the contract considered in this project pays a predetermined amount when a specific rainfall condition is satisfied. Historical rainfall observations can be used to construct a mathematical model that estimates the likelihood of the condition being met, and hence provides an estimate of the expected cost to the insurer.
+
+The main obstacle to estimating the probability of rainfall-related payouts is that rainfall observations on consecutive days are not always independent. A wet day might be more likely to be followed by another wet day rather than a dry day, meaning a model that relies purely on the average frequency of rainfall could produce misleading estimates. This is especially important for the contract we consider, since a payout requires consecutive wet days rather than simply a specified total number of wet days. Consequently, a Markov chain is introduced to represent the dependence between successive rainfall observations. For example, consider these two five day sequences, where \(W\) denotes a wet day and \(D\) a dry day:
+\[
+(W,D,W,D,W) \qquad \text{and} \qquad (W,W,W,D,D).
+\]
+Both contain three wet days, but only the second contains three consecutive wet days. This explains why marginal rainfall probabilities alone are insufficient.
+
+The insurance policy for this project covers a period of \(n\) consecutive days and pays a fixed amount \(A\) if at least \(r\) consecutive wet days occur during said period. Let \(E_{n,r}\) denote the event that such a sequence occurs. The financial liability of the insurance company can therefore be represented by \(L\), defined as:
+\[
+L=
+\begin{cases}
+A,&\text{if }E_{n,r}\text{ occurs},\\
+0,&\text{otherwise}.
+\end{cases}
+\]
+
+The pure premium is defined as the expected payout of the insurance contract. Taking the expectation of \(L\) gives
+\[
+\Pi(n,r)=\mathbb E[L]
+=A\mathbb P(E_{n,r})+0\mathbb P(E_{n,r}^{c})
+=A\mathbb P(E_{n,r}).
+\]
+Consequently, the main mathematical problem of this project is to estimate \(\mathbb P(E_{n,r})\), from which the pure premium can be calculated for any specified payout amount.
+
+
+We begin by estimating the transition probabilities of a three state Markov chain where we use the historical precipitation data and compare its stationary distribution with the observed state frequencies. Seasonal and historical variations are investigated to assess the suitability of a single transition matrix. Payout probabilities are estimated through Monte Carlo simulation and verified with an augmented Markov chain; the model is then compared with an independent rainfall model, and then an analysis of premium sensitivity to contract parameters, assumptions during modelling and rainfall thresholds. Finally, we consider the limitations of the model.  
+
+\section{Data and State Classification}
+
+To estimate the transition probabilities of the Markov chain, the HadUKP data set for Central England \citep{metoffice2026} was used to obtain historical daily precipitation observations; the period from the project specification is from 1st January 1931 to 31st December 2025, which has 34,699 daily observations. The series represents region percipitation in millimeters, constructed from observations across a wide network of network stations across Central England. To begin, the observations were arranged chronologically, to check for missing or invalid values, or duplicate observations and nulls. These checks are crucial when estimating transition probabilities since observations from non-consecutive days should not be treated as successive transitions of the rainfall process. 
+
+Daily rainfall is measured as a continuous variable which can take a large range of values. To construct a finite state Markov chain, the observations were divided into three categories (Dry, wet and very wet); this classification simplifies the modelling process while retaining information about different levels of daily precipitation. We differentiate between wet and very wet since it may be useful when estimating subsequent rainfall behavior, although - for determining wether a payout occurs - they are both treated as wet. 
+
+Let \(R_t\) denote the precipitation in millimeters on day \(t\), and let \(X_t\) represent the corresponding rainfall state. Following the project briefing, we define:
+\[
+X_t=
+\begin{cases}
+0,&R_t<1 \quad\text{(Dry)},\\
+1,&1\leq R_t<10 \quad\text{(Wet)},\\
+2,&R_t\geq10 \quad\text{(Very wet)}.
+\end{cases}
+\]
+The resulting state space is
+\[
+\mathcal S=\{0,1,2\}.
+\]
+Having classified the precipitation observations, we can determine the distribution of the three rainfall states. Let \(N=34,699\) denote the total number of observations and \(N_i\) denote the number of observations within the state \(i\in\mathcal S\). The frequency of each state and its corresponding empirical proportion are calculated as follows:
+\[
+N_i=\sum_{t=1}^{N}\mathbf{1}_{\{X_t=i\}},
+\qquad
+\hat f_i=\frac{N_i}{N},
+\]
+where \(\mathbf{1}_{\{X_t=i\}}\) is an indicator function equal to 1 if the rainfall observation on day \(t\) belongs to state \(i\), and 0 otherwise. Since each observation belongs to exactly one state, these proportions satisfy:
+\[
+\sum_{i=0}^{2}\hat f_i=1.
+\]
+The classification and subsequent frequency calculations were implemented in Python using the historical HadCEP observations, producing the results presented in Table 1.
+
+\begin{table}[H]
+    \centering
+    \caption{Empirical rainfall state frequencies, 1931--2025}
+    \label{tab:state_frequencies}
+    \begin{tabular}{clrr}
+        \toprule
+        State $i$ & Classification & Frequency $N_i$ & Proportion $\hat{f}_i$ \\
+        \midrule
+        0 & Dry      & 21,067 & 0.607136 \\
+        1 & Wet      & 12,590 & 0.362835 \\
+        2 & Very wet & 1,042  & 0.030030 \\
+        \midrule
+          & Total    & 34,699 & 1.000000 \\
+        \bottomrule
+    \end{tabular}
+
+    \par\smallskip
+    {\footnotesize\textit{Source: Own calculations using Met Office
+    HadCEP daily precipitation data (1931--2025).}}
+\end{table}
+From the information gathered in Table 1, we can extrapolate that approximately 60.71\% of historical observations are dry, whilst only 3\% are classified as very wet.States 1 and 2 - as previously discussed - both fall under "wet" which means the empirical proportion of wet days for the insurance contract condition is given by:
+\[
+\hat f_1+\hat f_2
+=\frac{13,632}{34,699}
+\approx0.392864
+\]
+However, these proportions alone provide no indication as the the dependence between consecutive rainfall observations. Consequently, we must estimate the transition probabilities between the three states to investigate the persistence of rainfall.
+
+
+
+\section{Markov Chain Model}
+\subsection{Transition Matrix Estimation}
+
+A Markov chain is defined as a stochastic process in which the probability distribution of the next state depends on the current state than the history. A rainfall process is initially modelled as \((X_t)_{t\geq1}\), which can be represented by a first-order Markov chain. Consequently, for   \(i,j\in\mathcal S\), the Markov property can be expressed as follows \citep[Sections 5.1--5.2]{grechuk2026}:
+\[
+\begin{aligned}
+&\mathbb P(X_{t+1}=j\mid X_t=i,X_{t-1},\ldots,X_1)\\
+&\qquad =
+\mathbb P(X_{t+1}=j\mid X_t=i).
+\end{aligned}
+\]
+For the initial model we assume alongside this that the transition probabilities do not depend on day \(t\). This assumption of time homogeneity, can be defined as:
+\[
+p_{ij}
+=
+\mathbb P(X_{t+1}=j\mid X_t=i),
+\qquad i,j\in\mathcal S.
+\]
+Following these assumptions, we can make a \(3\times3\) transition matrix \(P\) which represents the rainfall process, where \(p_{ij}\) denotes the probability of moving from state \(i\) to state \(j\) over one day. Since each rainfall observation belongs to only one of three states, the probabilities must sum to one. Therefore, the matrix takes the form:
+\[
+P=
+\begin{pmatrix}
+p_{00}&p_{01}&p_{02}\\
+p_{10}&p_{11}&p_{12}\\
+p_{20}&p_{21}&p_{22}
+\end{pmatrix},
+\]
+where,
+\[
+p_{ij}\geq0,
+\qquad
+\sum_{j=0}^{2}p_{ij}=1,
+\quad i\in\mathcal S.
+\]
+Since the true transition matrix \(P\) is unknown, we must estimate its entries using historical rainfall observations. This can be achieved by counting the number of transitions observed between each pair of rainfall states. Alongside this, we introduce an indicator function to count transitions between the observations; this is similar to the calculation of empirical state frequencies in Section 2. Let \(N_{ij}\) denote the number of observed transitions from \(i\) to state \(j\):
+\[
+N_{ij}
+=
+\sum_{t=1}^{N-1}
+\mathbf{1}_{\{X_t=i,\ X_{t+1}=j\}},
+\qquad i,j\in\mathcal S
+\]
+Each pair of consecutive observation contributes one transition. Since the dataset contains 34,699 observations, the total number of transitions satisfies:
+\[
+\sum_{i=0}^{2}\sum_{j=0}^{2}N_{ij}
+=
+N-1
+=
+34,698.
+\]
+The empirical transition probability from state \(i\) to state \(j\) 
+can therefore be estimated by dividing the number of observed transitions 
+from state \(i\) to state \(j\) by the total number of observed 
+transitions originating from state \(i\). This gives the estimator:
+\[
+\hat{p}_{ij}
+=
+\frac{N_{ij}}
+{\displaystyle\sum_{k=0}^{2}N_{ik}}.
+\]
+
+The following derivation demonstrates why this estimator is also 
+the maximum-likelihood estimate of \(p_{ij}\).
+
+To justify using the maximum likelihood \citep[Section 2.3 Notes]{grechuk2026}, we consider the sequence for rainfall \(x_1,\ldots,x_N\) - based on the initial observation n \(X_1=x_1\) - applying the Markov property allows us to express the observed sequence as:
+\[
+\begin{aligned}
+\mathcal L(P)
+&=\mathbb P(X_2=x_2,\ldots,X_N=x_N
+\mid X_1=x_1)\\
+&=\prod_{t=1}^{N-1}p_{x_tx_{t+1}}.
+\end{aligned}
+\]
+Since each transition from state \(i\) to state \(j\) occurs \(N_{ij}\) times, the likelihood can also be written as:
+\[
+\mathcal L(P)=
+\prod_{i=0}^{2}\prod_{j=0}^{2}
+p_{ij}^{N_{ij}}.
+\]
+Taking the natural logarithm simplifies the maximisation problem and doesn't change the solution - since the logarithm is always increasing. The log likelihood is thus shown as:
+\[
+\ell(P)=
+\sum_{i=0}^{2}\sum_{j=0}^{2}
+N_{ij}\log p_{ij}.
+\]
+
+
+
+
+\subsection{Stationary Distribution}
+
+
+
+\section{Seasonal and Historical Analysis}
+
+\subsection{Seasonality}
+
+
+
+\subsection{Historical Changes}
+
+
+
+\section{Payout Probability Estimation}
+
+\subsection{Monte Carlo Simulation}
+
+
+
+\subsection{Exact Probability Calculation}
+
+
+
+\section{Model Assessment}
+
+\subsection{Comparison with Independent Rainfall}
+
+
+
+\subsection{Assessment of the Markov Property}
+
+
+
+\section{Premium and Sensitivity Analysis}
+
+\subsection{Policy Duration and Run Length}
+
+
+
+\subsection{Rainfall Thresholds}
+
+
+
+\subsection{Modelling Assumptions}
+
+\section{Computational Implementation}
+
+\section{Discussion and Conclusion}
+
+
+
+% ==================================================
+% REFERENCES
+% ==================================================
+
+\clearpage
+
+\addcontentsline{toc}{section}{References}
+
+\begin{thebibliography}{9}
+
+\bibitem[Grechuk(2026)]{grechuk2026}
+Grechuk, B. (2026).
+\textit{Markov Processes: MA3404/MA4404/MA7404}.
+Lecture notes, Edition 4.
+University of Leicester.
+
+\bibitem[Met Office(2026)]{metoffice2026}
+Met Office Hadley Centre (2026).
+\textit{HadUKP: UK Regional Precipitation Dataset}.
+Available at:
+\url{https://www.metoffice.gov.uk/hadobs/hadukp/data/download.html}.
+Accessed 6 December 2026.
+
+\bibitem[Alexander and Jones(2001)]{alexander2001}
+Alexander, L. V. and Jones, P. D. (2001).
+Updated precipitation series for the U.K. and discussion
+of recent extremes.
+\textit{Atmospheric Science Letters}, 1(2), 142--150.
+\url{https://doi.org/10.1006/asle.2001.0025}.
+
+\bibitem[Schoof and Pryor(2008)]{schoof2008}
+Schoof, J. T. and Pryor, S. C. (2008).
+On the proper order of Markov chain model for daily
+precipitation occurrence in the contiguous United States.
+\textit{Journal of Applied Meteorology and Climatology}, 47(9).
+\url{https://doi.org/10.1175/2008JAMC1840.1}.
+
+\end{thebibliography}
+
+% ==================================================
+% OPTIONAL APPENDIX
+% ==================================================
+
+% \clearpage
+% \appendix
+% \section{Computational Implementation}
+
+\end{document}
